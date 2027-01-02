@@ -2,17 +2,27 @@
   "reliable": [
     {
       "version": "2.1",
-      "address": "https://enjoys.rocks",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
       "address": "https://extrait.facil.services",
       "uptime": 100
     },
     {
       "version": "2.1",
+      "address": "https://enjoys.rocks",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
       "address": "https://p.darklab.sh",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://paste.to",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://paste.aya.so",
       "uptime": 100
     },
     {
@@ -32,37 +42,27 @@
     },
     {
       "version": "2.1",
-      "address": "https://0.0g.gg",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://paste.aya.so",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://pb.fbin.in",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
       "address": "https://paste.coalserver.de",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://paste.dvotx.org",
+      "address": "https://0.0g.gg",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://bin.6600.fyi",
+      "address": "https://paste.systemli.org",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://privatebin.cyberius.es",
+      "address": "https://paste.mayhem.academy",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://cryptostorm.is/paste/",
       "uptime": 100
     },
     {
@@ -82,17 +82,37 @@
     },
     {
       "version": "2.1",
-      "address": "https://privatebin.mupim.ar",
-      "uptime": 99
-    },
-    {
-      "version": "2.1",
       "address": "https://paste.web.mm-core.de",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://paste.mayhem.academy",
+      "address": "https://paste.dvotx.org",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://privatebin.mupim.ar",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://bin.graveyard.sh",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://pbin.app.nyara.cloud",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://pb.fbin.in",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://privatebin.cyberius.es",
       "uptime": 100
     },
     {
@@ -107,17 +127,12 @@
     },
     {
       "version": "2.1",
-      "address": "https://bin.graveyard.sh",
+      "address": "https://private.keokee.com",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://paste.systemli.org",
-      "uptime": 99
-    },
-    {
-      "version": "2.1",
-      "address": "https://pbin.app.nyara.cloud",
+      "address": "https://cles.le-filament.com",
       "uptime": 100
     },
     {
@@ -127,37 +142,12 @@
     },
     {
       "version": "2.1",
-      "address": "https://paste.to",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://privatebin.vaclavek.cloud",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
       "address": "https://pbin.nadeko.net",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://cryptostorm.is/paste/",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://privatebin.nadeko.net",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://private.keokee.com",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://private.rmconsulting.com",
+      "address": "https://privatebin.vaclavek.cloud",
       "uptime": 100
     },
     {
@@ -172,12 +162,32 @@
     },
     {
       "version": "2.1",
-      "address": "https://paste.captain.webhop.org",
+      "address": "https://bin.outv.im",
       "uptime": 100
     },
     {
       "version": "2.1",
       "address": "https://bin.djarjo.com",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://privatebin.nadeko.net",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://bin.6600.fyi",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://paste.captain.webhop.org",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://private.rmconsulting.com",
       "uptime": 100
     },
     {
@@ -188,11 +198,16 @@
     {
       "version": "2.1",
       "address": "https://paste.nolog.cz",
-      "uptime": 99
+      "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://bin.infini.fr",
+      "address": "https://snip.dssr.ch",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://bin.habedieeh.re",
       "uptime": 100
     },
     {
@@ -202,8 +217,8 @@
     },
     {
       "version": "2.0",
-      "address": "https://bin.habedieeh.re",
-      "uptime": 99
+      "address": "https://copypaste.aiagency.now",
+      "uptime": 100
     },
     {
       "version": "2.1",
@@ -212,37 +227,7 @@
     },
     {
       "version": "2.1",
-      "address": "https://paste.gstd.eu",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
       "address": "https://privatebin.devol.it",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://textbin.quick-space.de",
-      "uptime": 100
-    },
-    {
-      "version": "2.0",
-      "address": "https://bin.hbubli.cc",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://cles.le-filament.com",
-      "uptime": 100
-    },
-    {
-      "version": "2.0",
-      "address": "https://copypaste.aiagency.now",
-      "uptime": 100
-    },
-    {
-      "version": "2.0",
-      "address": "https://0bin.me",
       "uptime": 100
     },
     {
@@ -252,7 +237,47 @@
     },
     {
       "version": "2.0",
+      "address": "https://0bin.me",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://bin.hbubli.cc",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://bin.infini.fr",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
       "address": "https://paste.grammicals.com",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://bin.isrt.fr",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://privatebin.sequanux.org",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://secrets.janjaapvandijk.nl",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://tools.beardic.cn/paste/",
+      "uptime": 100
+    },
+    {
+      "version": "2.1",
+      "address": "https://paste.gstd.eu",
       "uptime": 100
     },
     {
@@ -266,8 +291,8 @@
       "uptime": 100
     },
     {
-      "version": "2.0",
-      "address": "https://secrets.janjaapvandijk.nl",
+      "version": "2.1",
+      "address": "https://textbin.quick-space.de",
       "uptime": 100
     },
     {
@@ -276,13 +301,8 @@
       "uptime": 100
     },
     {
-      "version": "2.1",
-      "address": "https://bin.isrt.fr",
-      "uptime": 100
-    },
-    {
       "version": "2.0",
-      "address": "https://privatebin.sequanux.org",
+      "address": "https://pb.cmlmuf.org",
       "uptime": 100
     },
     {
@@ -311,8 +331,18 @@
       "uptime": 100
     },
     {
-      "version": "2.1",
-      "address": "https://tools.beardic.cn/paste/",
+      "version": "1.3",
+      "address": "https://pb.fly.dev",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://pb.1337-it.net",
+      "uptime": 100
+    },
+    {
+      "version": "1.7",
+      "address": "https://paste.tecff.de",
       "uptime": 100
     },
     {
@@ -322,17 +352,7 @@
     },
     {
       "version": "2.0",
-      "address": "https://secure.popien-webdesign.de",
-      "uptime": 100
-    },
-    {
-      "version": "1.7",
-      "address": "https://paste.tecff.de",
-      "uptime": 100
-    },
-    {
-      "version": "1.3",
-      "address": "https://pb.fly.dev",
+      "address": "https://notas.gatooscuro.xyz",
       "uptime": 100
     },
     {
@@ -346,18 +366,8 @@
       "uptime": 100
     },
     {
-      "version": "2.0",
-      "address": "https://pb.1337-it.net",
-      "uptime": 100
-    },
-    {
       "version": "1.7",
       "address": "https://pvnotes.sms-electro.no",
-      "uptime": 100
-    },
-    {
-      "version": "2.0",
-      "address": "https://notas.gatooscuro.xyz",
       "uptime": 100
     },
     {
@@ -372,22 +382,7 @@
     },
     {
       "version": "1.7",
-      "address": "https://bin.vdx.sh",
-      "uptime": 100
-    },
-    {
-      "version": "1.3",
-      "address": "https://private.cyclelab.eu",
-      "uptime": 100
-    },
-    {
-      "version": "1.7",
       "address": "https://privatebin.zebandt.dev",
-      "uptime": 100
-    },
-    {
-      "version": "2.1",
-      "address": "https://bin.outv.im",
       "uptime": 100
     },
     {
@@ -396,63 +391,8 @@
       "uptime": 100
     },
     {
-      "version": "1.1",
-      "address": "http://fresclan.free.fr",
-      "uptime": 100
-    },
-    {
-      "version": "1.6",
-      "address": "https://ots.allburosolutions.be",
-      "uptime": 100
-    },
-    {
-      "version": "1.5",
-      "address": "https://pastequest.com",
-      "uptime": 100
-    },
-    {
       "version": "1.7",
-      "address": "https://gilles.wittezaele.fr/paste/",
-      "uptime": 100
-    },
-    {
-      "version": "1.4",
-      "address": "https://pastebin.24unix.net",
-      "uptime": 100
-    },
-    {
-      "version": "1.3",
-      "address": "https://paste.i2pd.xyz",
-      "uptime": 100
-    },
-    {
-      "version": "1.7",
-      "address": "https://privatebin.is",
-      "uptime": 100
-    },
-    {
-      "version": "2.0",
-      "address": "https://safepad.pagnozzi.info",
-      "uptime": 100
-    },
-    {
-      "version": "1.1",
-      "address": "http://www.eliteclan.free.fr",
-      "uptime": 100
-    },
-    {
-      "version": "1.1",
-      "address": "http://valence.mikeofp.free.fr",
-      "uptime": 100
-    },
-    {
-      "version": "2.0",
-      "address": "https://paste.gnoppix.org",
-      "uptime": 100
-    },
-    {
-      "version": "1.7",
-      "address": "https://p.kapsi.fi",
+      "address": "https://bin.vdx.sh",
       "uptime": 100
     },
     {
@@ -466,8 +406,33 @@
       "uptime": 100
     },
     {
+      "version": "1.1",
+      "address": "http://fresclan.free.fr",
+      "uptime": 100
+    },
+    {
+      "version": "1.5",
+      "address": "https://pastequest.com",
+      "uptime": 100
+    },
+    {
+      "version": "1.3",
+      "address": "https://paste.i2pd.xyz",
+      "uptime": 100
+    },
+    {
+      "version": "1.4",
+      "address": "https://pastebin.24unix.net",
+      "uptime": 100
+    },
+    {
       "version": "2.0",
-      "address": "https://bin.chimuc.com",
+      "address": "https://safepad.pagnozzi.info",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://secure.popien-webdesign.de",
       "uptime": 100
     },
     {
@@ -476,9 +441,44 @@
       "uptime": 100
     },
     {
+      "version": "2.0",
+      "address": "https://paste.gnoppix.org",
+      "uptime": 100
+    },
+    {
+      "version": "1.7",
+      "address": "https://gilles.wittezaele.fr/paste/",
+      "uptime": 100
+    },
+    {
+      "version": "1.6",
+      "address": "https://ots.allburosolutions.be",
+      "uptime": 100
+    },
+    {
+      "version": "1.3",
+      "address": "https://private.cyclelab.eu",
+      "uptime": 100
+    },
+    {
+      "version": "2.0",
+      "address": "https://bin.chimuc.com",
+      "uptime": 100
+    },
+    {
+      "version": "1.7",
+      "address": "https://p.kapsi.fi",
+      "uptime": 100
+    },
+    {
       "version": "1.3",
       "address": "https://paste.tech-port.de",
-      "uptime": 99
+      "uptime": 100
+    },
+    {
+      "version": "1.7",
+      "address": "https://privatebin.mbiz.io",
+      "uptime": 100
     },
     {
       "version": "0.19",
@@ -491,18 +491,18 @@
       "uptime": 100
     },
     {
-      "version": "1.7",
-      "address": "https://privatebin.mbiz.io",
+      "version": "1.6",
+      "address": "https://paste.fitgirl-repacks.site",
+      "uptime": 100
+    },
+    {
+      "version": "1.1",
+      "address": "http://www.eliteclan.free.fr",
       "uptime": 100
     },
     {
       "version": "1.7",
       "address": "https://private.nowhere.com.au",
-      "uptime": 100
-    },
-    {
-      "version": "1.6",
-      "address": "https://paste.fitgirl-repacks.site",
       "uptime": 100
     },
     {
@@ -516,36 +516,41 @@
       "uptime": 100
     },
     {
+      "version": "1.1",
+      "address": "http://valence.mikeofp.free.fr",
+      "uptime": 100
+    },
+    {
       "version": "2.0",
       "address": "https://yhjf.gumin.cc.cd",
       "uptime": 100
     },
     {
-      "version": "2.1",
-      "address": "https://snip.dssr.ch",
+      "version": "1.7",
+      "address": "https://privatebin.is",
+      "uptime": 100
+    },
+    {
+      "version": "1.5",
+      "address": "https://ktbky.kaaass.net/paste/",
       "uptime": 100
     },
     {
       "version": "0.20",
       "address": "https://zerobin-legacy.dssr.ch",
       "uptime": 100
-    },
-    {
-      "version": "1.5",
-      "address": "https://ktbky.kaaass.net/paste/",
-      "uptime": 99
     }
   ],
   "low_uptime": null,
   "unreliable": [
     {
       "version": "2.1",
-      "address": "https://ots.kocsar.com",
+      "address": "https://bin.2255.me",
       "uptime": 100
     },
     {
       "version": "2.1",
-      "address": "https://bin.2255.me",
+      "address": "https://ots.kocsar.com",
       "uptime": 100
     },
     {
